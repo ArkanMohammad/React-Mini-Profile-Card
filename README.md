@@ -1,77 +1,114 @@
 # React Profile Card
 
-![alt text](image.png)
+![alt text](image-1.png)
 
-A simple React application that displays a collection of profile cards using functional components, props, and JSX.
+A simple React application that displays multiple profile cards using reusable functional components and props. This project was built to practice React fundamentals, including JSX, functional components, props, and rendering data from a JavaScript array.
+
+---
 
 ## Features
 
 - Display multiple profile cards
 - Reusable `ProfileCard` component
-- Data stored in a separate `profiles.js` file
-- Responsive grid layout
+- Profile data stored in `profiles.js`
+- Responsive card layout
 - Rounded profile images
-- Clean and simple UI
+- Navigation bar, main section, and footer
+- Clean and organized project structure
+
+---
 
 ## Technologies Used
 
 - React
-- JSX
-- JavaScript (ES6)
-- CSS
 - Vite
+- JavaScript (ES6)
+- JSX
+- CSS
+
+---
 
 ## Project Structure
 
-```
+```text
 src/
+│── components/
+│   ├── Navbar/
+│   ├── ProfileCard/
+│   ├── Main/
+│   └── Footer/
 │── App.jsx
 │── App.css
-│── ProfileCard.jsx
 │── profiles.js
 │── index.css
 └── main.jsx
 ```
 
+---
+
 ## Installation
 
-1. Clone the repository:
+Clone the repository:
 
 ```bash
-git clone https://github.com/ArkanMohammad/React-mini-profile-card
+git clone https://github.com/ArkanMohammad/React-Mini-Profile-Card.git
 ```
 
-2. Navigate to the project folder:
+Navigate to the project folder:
 
 ```bash
-cd react-profile-card-YOURNAME
+cd React-Mini-Profile-Card
 ```
 
-3. Install dependencies:
+Install dependencies:
 
 ```bash
 npm install
 ```
 
-4. Start the development server:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-5. Open the local URL shown in the terminal.
+---
+
+## Dependencies
+
+This project uses npm packages managed through `package.json`.
+
+Running:
+
+```bash
+npm install
+```
+
+will automatically install all required packages and create the `node_modules` folder.
+
+Main dependencies:
+
+- React
+- React DOM
+- Vite
+
+> Note: The `node_modules` folder is not included in the repository because it is generated automatically and ignored using `.gitignore`.
+
+---
 
 ## Learning Objectives
 
-This project demonstrates:
-
-- JSX syntax
+- JSX
 - Functional Components
 - Props
-- Rendering lists with `map()`
+- Rendering lists using `map()`
 - Component reusability
-- One-way data flow in React
+- One-way data flow
+
+---
 
 ## Author
 
 **Arkan Mohammad**
+
+Software Engineering Graduate | Front-End Developer
