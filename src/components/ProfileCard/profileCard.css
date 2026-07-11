@@ -1,0 +1,29 @@
+.card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  padding: 20px;
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.card h2 {
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+.card h3 {
+  color: #666;
+  margin-bottom: 10px;
+}
+.card p {
+  color: #444;
+}

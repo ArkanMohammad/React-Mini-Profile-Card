@@ -1,0 +1,15 @@
+.main {
+  text-align: center;
+  margin: 30px auto;
+  max-width: 800px;
+}
+.main h2 {
+  font-size: 36px;
+  color: #333;
+  margin-bottom: 15px;
+}
+.main p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #666;
+}
